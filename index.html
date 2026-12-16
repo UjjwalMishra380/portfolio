@@ -434,27 +434,7 @@
 
           <h3 class="h3 clients-title">Clients</h3>
 
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="https://ujjwalmishra380.github.io/Beyond-Touch/" target="_blank" rel="noopener noreferrer" aria-label="Visit Beyond Touch">
-                <img src="./assets/images/beyond-touch.png" alt="Beyond Touch client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="https://ujjwalmishra380.github.io/Reelwala/" target="_blank" rel="noopener noreferrer" aria-label="Visit Reelwala">
-                <img src="./assets/images/reelwala.png" alt="Reelwala client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="https://maps.app.goo.gl/EBgHqqYY5TpSxcBQ6" target="_blank" rel="noopener noreferrer" aria-label="Visit Hair by MJ on Google Maps">
-                <img src="./assets/images/hairbymj.png" alt="Hair by MJ client logo">
-              </a>
-            </li>
-
-          </ul>
+          <ul class="clients-list" data-client-list aria-label="Client AI case studies"></ul>
 
         </section>
 
@@ -558,22 +538,12 @@
               <span>2024 — 2025</span>
 
               <p class="timeline-text">
-                work on practical machine learning, data science, and AI solutions tied to real-world engineering, lab/industrial systems, and technical training initiatives.
+                I worked on practical machine learning, data science, and AI solutions tied to real-world engineering, lab/industrial systems, and technical training initiatives.
               </p>
 
             </li>
 
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Web designer</h4>
-
-              <span>2021 — 2024</span>
-
-              <p class="timeline-text">Design modern, responsive web pages and landing experiences aligned with Maruti Builder’s brand aesthetic, structural precision, and trustworthiness.
-                
-              </p>
-
-            </li>
+            
 
           </ol>
 
@@ -588,7 +558,7 @@
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">Web design</h5>
+                <h5 class="h5">Generative AI & LLMs</h5>
                 <data value="80">80%</data>
               </div>
 
@@ -601,7 +571,7 @@
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">Machine Learning</h5>
+                <h5 class="h5">Machine Learning & Vision</h5>
                 <data value="70">70%</data>
               </div>
 
@@ -614,7 +584,7 @@
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">Branding</h5>
+                <h5 class="h5">Backend, Inference & MLOps</h5>
                 <data value="90">90%</data>
               </div>
 
@@ -627,7 +597,7 @@
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">Customer Service</h5>
+                <h5 class="h5">Databases & Vector Stores</h5>
                 <data value="50">50%</data>
               </div>
 
@@ -735,6 +705,18 @@
                 <p class="project-category">Website</p>
               </a>
             </li>
+             <li class="project-item active" data-filter-item data-category="Clients">
+              <a href="https://www.instagram.com/maruti.builders/" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img project-logo">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="open-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/Maruti.png" alt="Maruti Builders" loading="lazy">
+                </figure>
+                <h3 class="project-title">Maruti Builders</h3>
+                <p class="project-category">Client</p>
+              </a>
+            </li>
 
             <li class="project-item active" data-filter-item data-category="ai/ml">
               <a href="https://ujjwalmishra380.github.io/Reelwala/" target="_blank" rel="noopener noreferrer">
@@ -833,7 +815,85 @@
 
     </div>
 
+    <div class="client-modal" data-client-modal aria-hidden="true">
+      <div class="client-modal-backdrop" data-client-modal-backdrop></div>
+      <section class="client-modal-panel" role="dialog" aria-modal="true" aria-labelledby="client-modal-name">
+        <button class="client-modal-close" type="button" data-client-modal-close aria-label="Close case study">&times;</button>
+        <div class="client-modal-heading">
+          <div class="client-modal-brand" data-client-modal-brand></div>
+          <div>
+            <p class="client-modal-tag" data-client-modal-tag></p>
+            <h2 class="h2" id="client-modal-name" data-client-modal-name></h2>
+          </div>
+        </div>
+        <div class="client-modal-content">
+          <p class="client-modal-eyebrow">Project</p>
+          <h3 data-client-modal-project></h3>
+          <p class="client-modal-role" data-client-modal-role></p>
+          <p class="client-modal-eyebrow">AI Engineering Overview</p>
+          <p class="client-modal-summary" data-client-modal-summary></p>
+          <ul class="client-modal-highlights" data-client-modal-highlights></ul>
+          <div class="client-impact" data-client-modal-impact></div>
+          <p class="client-modal-eyebrow">Technology</p>
+          <ul class="client-tech-list" data-client-modal-tech></ul>
+          <div class="client-modal-links" data-client-modal-links hidden></div>
+        </div>
+      </section>
+    </div>
+
   </main>
+
+  <aside class="portfolio-chat" data-portfolio-chat aria-label="Portfolio AI assistant">
+    <div class="chat-tooltip" data-chat-tooltip>
+      <span>Ask my AI about my projects</span>
+      <button type="button" data-chat-tooltip-close aria-label="Dismiss assistant tooltip">&times;</button>
+    </div>
+    <section class="chat-drawer" data-chat-drawer aria-hidden="true" aria-label="Portfolio AI Assistant">
+      <header class="chat-header">
+        <div class="chat-header-avatar" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <rect x="8" y="12" width="32" height="25" rx="9" />
+            <path d="M24 5v7" />
+            <path class="robot-eye" d="M18 22h.1" />
+            <path class="robot-eye" d="M30 22h.1" />
+            <path d="M18 30h12M5 22v8M43 22v8" />
+            <circle cx="24" cy="5" r="2" />
+          </svg>
+        </div>
+        <div class="chat-header-copy">
+          <h2>Portfolio AI Assistant</h2>
+          <span class="chat-ready-badge"><i></i> RAG Ready</span>
+        </div>
+        <button class="chat-close" type="button" data-chat-close aria-label="Close chat">&times;</button>
+      </header>
+      <div class="chat-messages" data-chat-messages aria-live="polite" aria-relevant="additions">
+        <p class="chat-message assistant">Hi, I can help you explore Ujjwal's AI projects, tools, and client work.</p>
+        <div class="chat-quick-prompts" data-chat-prompts>
+          <button type="button">Maruti Builders RAG Copilot</button>
+          <button type="button">Ujjwal's AI Tech Stack</button>
+          <button type="button">Computer Vision Projects</button>
+        </div>
+      </div>
+      <form class="chat-composer" data-chat-form>
+        <label class="visually-hidden" for="chat-message-input">Ask about projects</label>
+        <input id="chat-message-input" type="text" placeholder="Ask about a project..." autocomplete="off" data-chat-input>
+        <button type="submit" aria-label="Send message">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 17 8-17 8 3-8-3-8Zm3 8h14" /></svg>
+        </button>
+      </form>
+    </section>
+    <button class="chat-launcher" type="button" data-chat-toggle aria-label="Open portfolio AI assistant" aria-expanded="false">
+      <span class="chat-launcher-ring"></span>
+      <svg viewBox="0 0 48 48" role="img" aria-label="Robot assistant">
+        <rect x="8" y="12" width="32" height="25" rx="9" />
+        <path d="M24 5v7" />
+        <path class="robot-eye" d="M18 22h.1" />
+        <path class="robot-eye" d="M30 22h.1" />
+        <path d="M18 30h12M5 22v8M43 22v8" />
+        <circle cx="24" cy="5" r="2" />
+      </svg>
+    </button>
+  </aside>
 
   <a class="resume-download" href="./assets/files/UjjwalResume.pdf" download="UjjwalResume.pdf"
     aria-label="Download Ujjwal Mishra's resume as a PDF" title="Download resume">
