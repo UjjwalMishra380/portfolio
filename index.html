@@ -745,6 +745,9 @@
             </li>
 
             <li class="project-item active" data-filter-item data-category="clients">
+              <a href="https://maps.app.goo.gl/EBgHqqYY5TpSxcBQ6" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img project-logo">
+                  <div class="project-item-icon-box">
                     <ion-icon name="open-outline"></ion-icon>
                   </div>
                   <img src="./assets/images/hairbymj.png" alt="Hair by MJ client" loading="lazy">
@@ -812,29 +815,33 @@
 
     </div>
 
-        <div class="client-modal-heading">
-          <div class="client-modal-brand" data-client-modal-brand></div>
-          <div>
-            <p class="client-modal-tag" data-client-modal-tag></p>
-            <h2 class="h2" id="client-modal-name" data-client-modal-name></h2>
-          </div>
-        </div>
-        <div class="client-modal-content">
-          <p class="client-modal-eyebrow">Project</p>
-          <h3 data-client-modal-project></h3>
-          <p class="client-modal-role" data-client-modal-role></p>
-          <p class="client-modal-eyebrow">AI Engineering Overview</p>
-          <p class="client-modal-summary" data-client-modal-summary></p>
-          <ul class="client-modal-highlights" data-client-modal-highlights></ul>
-          <div class="client-impact" data-client-modal-impact></div>
-          <p class="client-modal-eyebrow">Technology</p>
-          <ul class="client-tech-list" data-client-modal-tech></ul>
-          <div class="client-modal-links" data-client-modal-links hidden></div>
-        </div>
-      </section>
-    </div>
-
   </main>
+
+  <div class="client-modal" data-client-modal role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="client-modal-name">
+    <div class="client-modal-backdrop" data-client-modal-backdrop></div>
+    <section class="client-modal-panel">
+      <button class="client-modal-close" type="button" data-client-modal-close aria-label="Close client details">&times;</button>
+      <div class="client-modal-heading">
+        <div class="client-modal-brand" data-client-modal-brand></div>
+        <div>
+          <p class="client-modal-tag" data-client-modal-tag></p>
+          <h2 class="h2" id="client-modal-name" data-client-modal-name></h2>
+        </div>
+      </div>
+      <div class="client-modal-content">
+        <p class="client-modal-eyebrow">Project</p>
+        <h3 data-client-modal-project></h3>
+        <p class="client-modal-role" data-client-modal-role></p>
+        <p class="client-modal-eyebrow">AI Engineering Overview</p>
+        <p class="client-modal-summary" data-client-modal-summary></p>
+        <ul class="client-modal-highlights" data-client-modal-highlights></ul>
+        <div class="client-impact" data-client-modal-impact></div>
+        <p class="client-modal-eyebrow">Technology</p>
+        <ul class="client-tech-list" data-client-modal-tech></ul>
+        <div class="client-modal-links" data-client-modal-links hidden></div>
+      </div>
+    </section>
+  </div>
 
   <aside class="portfolio-chat" data-portfolio-chat aria-label="Portfolio AI assistant">
     <div class="chat-tooltip" data-chat-tooltip>

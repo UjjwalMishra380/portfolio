@@ -1391,10 +1391,10 @@ body.client-modal-open .portfolio-chat { display: none; }
   grid-template-columns: 1fr;
   gap: 30px;
   margin-bottom: 10px;
+  overflow-x: hidden;
 }
 
-.project-item { display: none; }
-
+.project-item { display: none; position:relative;}
 .project-item.active {
   display: block;
   animation: scaleUp 0.25s ease forwards;
@@ -1463,7 +1463,9 @@ body.client-modal-open .portfolio-chat { display: none; }
 
 .project-logo img {
   object-fit: contain;
-  padding: 18px;
+  max-width: 90%;
+  max-height: 90%;
+  padding: 4px;
   background: var(--eerie-black-2);
 }
 
