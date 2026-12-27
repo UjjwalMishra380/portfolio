@@ -1,6 +1,0 @@
-import time
-a = time.time()
-for i in range(1,10):
-    print("Hello")
-print(time.time()-start)
-''
