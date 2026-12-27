@@ -72,9 +72,11 @@ const CLIENT_PROJECTS = {
 };
 
 const PORTFOLIO_SKILLS = [
-  'Python', 'PyTorch', 'Machine Learning', 'Computer Vision', 'Edge AI', 'Generative AI',
-  'LLMs', 'RAG', 'LangChain', 'FastAPI', 'FAISS', 'Chroma', 'SQL', 'Pandas',
-  'scikit-learn', 'Power BI', 'Playwright', 'Selenium'
+  'Python', 'SQL', 'Node.js', 'REST APIs', 'Data Structures', 'PyTorch', 'Machine Learning',
+  'Deep Learning', 'Computer Vision', 'Edge AI', 'Generative AI', 'LLMs', 'RAG', 'LangChain',
+  'FastAPI', 'FAISS', 'Chroma', 'NLP', 'Semantic Search', 'Scikit-Learn', 'XGBoost',
+  'AWS', 'Azure', 'Docker', 'Claude', 'Anthropic Claude', 'Ollama', 'n8n', 'Playwright',
+  'Selenium', 'Power BI', 'Excel', 'LabelMe', 'Pandas'
 ];
 
 // Set this to a deployed FastAPI/LangChain endpoint; an empty URL uses local portfolio retrieval.
